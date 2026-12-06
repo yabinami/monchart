@@ -3,17 +3,27 @@ entries:
   monchart:
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-06T15:55:45.683559977+01:00"
+    created: "2026-12-06T16:05:00.989924662+01:00"
+    description: A Helm chart for Kubernetes
+    digest: 48fca5dd261ebe4c56c2332d0644e02a03e4db6c194ebc7de61ea7e6054302ec
+    name: monchart
+    type: application
+    urls:
+    - https://yabinami.github.io/monchart/monchart-0.1.4.tgz
+    version: 0.1.4
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-12-06T16:05:00.993546116+01:00"
     description: A Helm chart for Kubernetes
     digest: 69291ed559fca25f0f65600c59811d076b862193a22fe92a8db7a268903d4470
     name: monchart
     type: application
     urls:
-    - https://yabinami.github.io/monchart/monchart-0.1.3.tgz
+    - https://yabinami.github.io/monchart/monchart/monchart-0.1.3.tgz
     version: 0.1.3
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-06T15:55:45.685829248+01:00"
+    created: "2026-12-06T16:05:00.992291135+01:00"
     description: A Helm chart for Kubernetes
     digest: 8527f1f5c3ed2ae4eaa5faa9a3fcf60a23378cb1253ee1732747697b149eaa5c
     name: monchart
@@ -23,7 +33,7 @@ entries:
     version: 0.1.2
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-06T15:55:45.684857343+01:00"
+    created: "2026-12-06T16:05:00.991278688+01:00"
     description: A Helm chart for Kubernetes
     digest: 2ab7999a59356a009d6d599bdfa26d7f056e4e9aefa715ec49b0a661527a1387
     name: monchart
@@ -33,7 +43,7 @@ entries:
     version: 0.1.1
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-06T15:55:45.684137933+01:00"
+    created: "2026-12-06T16:05:00.990516304+01:00"
     description: A Helm chart for Kubernetes
     digest: d32f9969c75e0563e64c6935f0a69b3580bd1ad7f9ff4837f509129c2c8de469
     name: monchart
@@ -41,4 +51,4 @@ entries:
     urls:
     - https://yabinami.github.io/monchart/monchart/monchart-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-06T15:55:45.682129101+01:00"
+generated: "2026-12-06T16:05:00.987348156+01:00"
