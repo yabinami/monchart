@@ -3,12 +3,22 @@ entries:
   monchart:
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-04T17:51:46.075053954+01:00"
+    created: "2026-12-06T15:35:04.69733413+01:00"
+    description: A Helm chart for Kubernetes
+    digest: 2ab7999a59356a009d6d599bdfa26d7f056e4e9aefa715ec49b0a661527a1387
+    name: monchart
+    type: application
+    urls:
+    - https://yabinami.github.io/monchart/monchart-0.1.1.tgz
+    version: 0.1.1
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-12-06T15:35:04.698501061+01:00"
     description: A Helm chart for Kubernetes
     digest: d32f9969c75e0563e64c6935f0a69b3580bd1ad7f9ff4837f509129c2c8de469
     name: monchart
     type: application
     urls:
-    - https://yabinami.github.io/monchart/monchart-0.1.0.tgz
+    - https://yabinami.github.io/monchart/monchart/monchart-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-04T17:51:46.069977805+01:00"
+generated: "2026-12-06T15:35:04.695468913+01:00"
